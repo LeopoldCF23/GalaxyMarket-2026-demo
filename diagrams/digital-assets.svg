@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="460" viewBox="0 0 1120 460">
+  <rect width="1120" height="460" rx="18" fill="#12101c"/>
+  <text x="36" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="650">From listings to digital assets</text>
+  <text x="36" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">The marketplace screens stay. The object they sell changes from a collectible drop to a usable right.</text>
+
+  <rect x="36" y="104" width="470" height="300" rx="16" fill="#1c1830" stroke="#3d355f"/>
+  <text x="60" y="140" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">Current marketplace idea</text>
+  <text x="60" y="178" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16">Collection and item pages</text>
+  <text x="60" y="206" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Floor price, top bid, listings</text>
+  <text x="60" y="234" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Art, music, photo, sport, worlds</text>
+  <text x="60" y="262" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Creator rankings</text>
+  <text x="60" y="290" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Wallet connect on the item page</text>
+  <text x="60" y="318" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">NFT Lab mint form</text>
+  <text x="60" y="368" fill="#f0c14b" font-family="Segoe UI, sans-serif" font-size="14">Value is the resale price</text>
+
+  <path d="M530 250 H590" stroke="#f0c14b" stroke-width="1.5"/>
+  <path d="M582 244 L594 250 L582 256" fill="none" stroke="#f0c14b" stroke-width="1.5"/>
+
+  <rect x="614" y="104" width="470" height="300" rx="16" fill="#241c40" stroke="#f0c14b"/>
+  <text x="638" y="140" fill="#f0c14b" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">Digital asset</text>
+  <text x="638" y="178" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16">Entitlement with a media face</text>
+  <text x="638" y="206" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Season pass, stake receipt, table skin</text>
+  <text x="638" y="234" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Game access, fee discount, badge</text>
+  <text x="638" y="262" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Usable inside play and staking</text>
+  <text x="638" y="290" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Optional transfer, rental, or expiry</text>
+  <text x="638" y="318" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Lab publishes a draft, not a drop</text>
+  <text x="638" y="368" fill="#3dcc8a" font-family="Segoe UI, sans-serif" font-size="14">Value is what the asset lets you do</text>
+</svg>

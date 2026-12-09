@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="760" viewBox="0 0 1120 760">
+  <rect width="1120" height="760" rx="18" fill="#12101c"/>
+  <text x="36" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="600">Target platform</text>
+  <text x="36" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">The React client stays. Each landing feature becomes a service with its own data.</text>
+
+  <rect x="360" y="96" width="400" height="56" rx="12" fill="#1c1830" stroke="#f0c14b"/>
+  <text x="560" y="130" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">Web client - current React app</text>
+
+  <path d="M560 152 V176" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M554 170 L560 182 L566 170" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+
+  <rect x="300" y="186" width="520" height="56" rx="12" fill="#241c40" stroke="#8b6cff"/>
+  <text x="560" y="220" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16" font-weight="600">API gateway - identity check, routing, rate limits</text>
+
+  <path d="M560 242 V276" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M156 276 H944" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M156 276 V300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M412 276 V300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M668 276 V300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M944 276 V300" stroke="#6d648c" stroke-width="1.5"/>
+
+  <g font-family="Segoe UI, sans-serif" font-size="15" fill="#f4f1ea">
+    <rect x="36" y="300" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="156" y="334" text-anchor="middle">Identity</text>
+    <rect x="292" y="300" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="412" y="334" text-anchor="middle">Wallet</text>
+    <rect x="548" y="300" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="668" y="334" text-anchor="middle">Catalog</text>
+    <rect x="804" y="300" width="280" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="944" y="334" text-anchor="middle">Staking</text>
+
+    <rect x="36" y="374" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="156" y="408" text-anchor="middle">Games</text>
+    <rect x="292" y="374" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="412" y="408" text-anchor="middle">Affiliate</text>
+    <rect x="548" y="374" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="668" y="408" text-anchor="middle">Ledger and claim</text>
+    <rect x="804" y="374" width="280" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="944" y="408" text-anchor="middle">Trading</text>
+
+    <rect x="36" y="448" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="156" y="482" text-anchor="middle">AI studio</text>
+    <rect x="292" y="448" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="412" y="482" text-anchor="middle">Notifications</text>
+    <rect x="548" y="448" width="240" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="668" y="482" text-anchor="middle">Support</text>
+    <rect x="804" y="448" width="280" height="58" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="944" y="482" text-anchor="middle">Rankings</text>
+  </g>
+
+  <path d="M156 358 V374" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M412 358 V374" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M668 358 V374" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M944 358 V374" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M156 432 V448" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M412 432 V448" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M668 432 V448" stroke="#6d648c" stroke-width="1.25"/>
+  <path d="M944 432 V448" stroke="#6d648c" stroke-width="1.25"/>
+
+  <rect x="36" y="540" width="1048" height="52" rx="12" fill="#241c40" stroke="#f0c14b"/>
+  <text x="560" y="572" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Event bus - stake.locked, bet.settled, volume.updated, claim.ready, asset.published</text>
+
+  <rect x="36" y="624" width="330" height="72" rx="12" fill="#1c1830" stroke="#3d355f"/>
+  <text x="201" y="654" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Service databases</text>
+  <text x="201" y="676" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">One store per service</text>
+
+  <rect x="386" y="624" width="330" height="72" rx="12" fill="#1c1830" stroke="#3d355f"/>
+  <text x="551" y="654" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Media store</text>
+  <text x="551" y="676" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Art, previews, AI drafts</text>
+
+  <rect x="736" y="624" width="348" height="72" rx="12" fill="#1c1830" stroke="#3d355f"/>
+  <text x="910" y="654" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Chain indexers</text>
+  <text x="910" y="676" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Balances, transfers, finality</text>
+
+  <text x="36" y="732" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">The gateway routes calls. It does not own a shared database.</text>
+</svg>

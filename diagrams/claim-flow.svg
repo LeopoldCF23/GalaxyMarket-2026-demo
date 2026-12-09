@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="420" viewBox="0 0 1120 420">
+  <rect width="1120" height="420" rx="18" fill="#12101c"/>
+  <text x="36" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="650">Claim path</text>
+  <text x="36" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">The home earnings panel becomes a real pipeline: validate, queue, then pay.</text>
+
+  <g font-family="Segoe UI, sans-serif" font-size="14" fill="#f4f1ea">
+    <rect x="36" y="110" width="200" height="64" rx="12" fill="#1c1830" stroke="#f0c14b"/>
+    <text x="136" y="148" text-anchor="middle">Staking interest</text>
+    <rect x="36" y="190" width="200" height="64" rx="12" fill="#1c1830" stroke="#8b6cff"/>
+    <text x="136" y="228" text-anchor="middle">Game rewards</text>
+    <rect x="36" y="270" width="200" height="64" rx="12" fill="#1c1830" stroke="#3dcc8a"/>
+    <text x="136" y="308" text-anchor="middle">Affiliate bonus</text>
+  </g>
+
+  <path d="M236 142 H300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M236 222 H300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M236 302 H300" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M300 142 V302" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M300 222 H336" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M328 216 L340 222 L328 228" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+
+  <rect x="348" y="176" width="200" height="92" rx="12" fill="#241c40" stroke="#f0c14b"/>
+  <text x="448" y="214" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16" font-weight="650">Ledger</text>
+  <text x="448" y="238" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">One balance per user</text>
+
+  <path d="M548 222 H604" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M596 216 L608 222 L596 228" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+
+  <g font-family="Segoe UI, sans-serif" font-size="14" fill="#f4f1ea">
+    <rect x="616" y="108" width="220" height="52" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="726" y="140" text-anchor="middle">1. Validation</text>
+    <rect x="616" y="176" width="220" height="52" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="726" y="208" text-anchor="middle">2. Queued</text>
+    <rect x="616" y="244" width="220" height="52" rx="12" fill="#1c1830" stroke="#3dcc8a"/>
+    <text x="726" y="276" text-anchor="middle">3. Ready</text>
+  </g>
+
+  <path d="M836 270 H892" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M884 264 L896 270 L884 276" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+
+  <rect x="904" y="176" width="180" height="92" rx="12" fill="#1c1830" stroke="#ff7eb3"/>
+  <text x="994" y="214" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16" font-weight="650">Wallet payout</text>
+  <text x="994" y="238" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">User claims once</text>
+
+  <text x="36" y="380" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Home labels this pipeline Active, Payout, Mining, and New. Those become ledger states, not static colors.</text>
+</svg>

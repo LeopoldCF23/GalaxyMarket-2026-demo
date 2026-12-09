@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320">
+  <rect width="1080" height="320" rx="18" fill="#12101c"/>
+  <text x="40" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="650">SoftGalaxy value loop</text>
+  <text x="40" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Stake, play, refer, and claim settle in one earnings dashboard.</text>
+
+  <rect x="36" y="108" width="210" height="118" rx="14" fill="#1c1830" stroke="#f0c14b" stroke-width="1.5"/>
+  <text x="56" y="142" fill="#f0c14b" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">01</text>
+  <text x="56" y="168" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="18" font-weight="650">Stake</text>
+  <text x="56" y="192" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Lock BET into pools</text>
+  <text x="56" y="210" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">that fund the house.</text>
+
+  <rect x="302" y="108" width="210" height="118" rx="14" fill="#1c1830" stroke="#8b6cff" stroke-width="1.5"/>
+  <text x="322" y="142" fill="#8b6cff" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">02</text>
+  <text x="322" y="168" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="18" font-weight="650">Play</text>
+  <text x="322" y="192" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Roulette, slots, sports,</text>
+  <text x="322" y="210" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">and prediction.</text>
+
+  <rect x="568" y="108" width="210" height="118" rx="14" fill="#1c1830" stroke="#3dcc8a" stroke-width="1.5"/>
+  <text x="588" y="142" fill="#3dcc8a" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">03</text>
+  <text x="588" y="168" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="18" font-weight="650">Refer</text>
+  <text x="588" y="192" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Binary and linear</text>
+  <text x="588" y="210" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">network volume.</text>
+
+  <rect x="834" y="108" width="210" height="118" rx="14" fill="#1c1830" stroke="#ff7eb3" stroke-width="1.5"/>
+  <text x="854" y="142" fill="#ff7eb3" font-family="Segoe UI, sans-serif" font-size="13" font-weight="650">04</text>
+  <text x="854" y="168" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="18" font-weight="650">Claim</text>
+  <text x="854" y="192" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">One payout path for</text>
+  <text x="854" y="210" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">every reward type.</text>
+
+  <path d="M246 167 H292" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M286 162 L298 167 L286 172" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M512 167 H558" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M552 162 L564 167 L552 172" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M778 167 H824" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M818 162 L830 167 L818 172" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+
+  <path d="M939 226 V258 H141 V226" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+  <path d="M136 232 L141 220 L146 232" fill="none" stroke="#6d648c" stroke-width="1.5"/>
+  <text x="430" y="278" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Earnings return to the same dashboard</text>
+</svg>

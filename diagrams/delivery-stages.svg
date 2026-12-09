@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="430" viewBox="0 0 1120 430">
+  <rect width="1120" height="430" rx="18" fill="#12101c"/>
+  <text x="36" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="650">Delivery stages</text>
+  <text x="36" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">Each stage ships a landing feature on its own service. Later stages subscribe to earlier events.</text>
+
+  <g font-family="Segoe UI, sans-serif">
+    <rect x="36" y="100" width="250" height="130" rx="14" fill="#1c1830" stroke="#f0c14b"/>
+    <text x="54" y="130" fill="#f0c14b" font-size="13" font-weight="650">Stage 0</text>
+    <text x="54" y="156" fill="#f4f1ea" font-size="18" font-weight="650">Foundation</text>
+    <text x="54" y="182" fill="#b7b0c9" font-size="13">Gateway, identity,</text>
+    <text x="54" y="202" fill="#b7b0c9" font-size="13">event bus</text>
+
+    <rect x="302" y="100" width="250" height="130" rx="14" fill="#1c1830" stroke="#8b6cff"/>
+    <text x="320" y="130" fill="#8b6cff" font-size="13" font-weight="650">Stage 1</text>
+    <text x="320" y="156" fill="#f4f1ea" font-size="18" font-weight="650">Home</text>
+    <text x="320" y="182" fill="#b7b0c9" font-size="13">Stats, earnings,</text>
+    <text x="320" y="202" fill="#b7b0c9" font-size="13">volume indicators</text>
+
+    <rect x="568" y="100" width="250" height="130" rx="14" fill="#1c1830" stroke="#8b6cff"/>
+    <text x="586" y="130" fill="#8b6cff" font-size="13" font-weight="650">Stage 2</text>
+    <text x="586" y="156" fill="#f4f1ea" font-size="18" font-weight="650">Marketplace</text>
+    <text x="586" y="182" fill="#b7b0c9" font-size="13">Catalog, item page,</text>
+    <text x="586" y="202" fill="#b7b0c9" font-size="13">rankings read model</text>
+
+    <rect x="834" y="100" width="250" height="130" rx="14" fill="#1c1830" stroke="#f0c14b"/>
+    <text x="852" y="130" fill="#f0c14b" font-size="13" font-weight="650">Stage 3</text>
+    <text x="852" y="156" fill="#f4f1ea" font-size="18" font-weight="650">Staking</text>
+    <text x="852" y="182" fill="#b7b0c9" font-size="13">Pools, locks,</text>
+    <text x="852" y="202" fill="#b7b0c9" font-size="13">yield positions</text>
+
+    <rect x="36" y="256" width="250" height="130" rx="14" fill="#1c1830" stroke="#3dcc8a"/>
+    <text x="54" y="286" fill="#3dcc8a" font-size="13" font-weight="650">Stage 4</text>
+    <text x="54" y="312" fill="#f4f1ea" font-size="18" font-weight="650">Play</text>
+    <text x="54" y="338" fill="#b7b0c9" font-size="13">Roulette, slots,</text>
+    <text x="54" y="358" fill="#b7b0c9" font-size="13">sports, prediction</text>
+
+    <rect x="302" y="256" width="250" height="130" rx="14" fill="#1c1830" stroke="#3dcc8a"/>
+    <text x="320" y="286" fill="#3dcc8a" font-size="13" font-weight="650">Stage 5</text>
+    <text x="320" y="312" fill="#f4f1ea" font-size="18" font-weight="650">Refer</text>
+    <text x="320" y="338" fill="#b7b0c9" font-size="13">Genealogy tree,</text>
+    <text x="320" y="358" fill="#b7b0c9" font-size="13">left and right volume</text>
+
+    <rect x="568" y="256" width="250" height="130" rx="14" fill="#1c1830" stroke="#ff7eb3"/>
+    <text x="586" y="286" fill="#ff7eb3" font-size="13" font-weight="650">Stage 6</text>
+    <text x="586" y="312" fill="#f4f1ea" font-size="18" font-weight="650">Claim</text>
+    <text x="586" y="338" fill="#b7b0c9" font-size="13">Validation, queue,</text>
+    <text x="586" y="358" fill="#b7b0c9" font-size="13">ready payout</text>
+
+    <rect x="834" y="256" width="250" height="130" rx="14" fill="#1c1830" stroke="#ff7eb3"/>
+    <text x="852" y="286" fill="#ff7eb3" font-size="13" font-weight="650">Stage 7</text>
+    <text x="852" y="312" fill="#f4f1ea" font-size="18" font-weight="650">Extend</text>
+    <text x="852" y="338" fill="#b7b0c9" font-size="13">Multichain trading</text>
+    <text x="852" y="358" fill="#b7b0c9" font-size="13">and AI studio</text>
+  </g>
+</svg>

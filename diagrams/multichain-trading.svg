@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480">
+  <rect width="1120" height="480" rx="18" fill="#12101c"/>
+  <text x="36" y="42" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="22" font-weight="650">Multichain trading</text>
+  <text x="36" y="68" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="14">The trading page shows one market. Chain adapters sit behind a single quote.</text>
+
+  <g font-family="Segoe UI, sans-serif" font-size="14" fill="#f4f1ea">
+    <rect x="36" y="108" width="180" height="56" rx="12" fill="#1c1830" stroke="#8b6cff"/>
+    <text x="126" y="142" text-anchor="middle">EVM wallets</text>
+    <rect x="232" y="108" width="180" height="56" rx="12" fill="#1c1830" stroke="#3dcc8a"/>
+    <text x="322" y="142" text-anchor="middle">Solana</text>
+    <rect x="428" y="108" width="180" height="56" rx="12" fill="#1c1830" stroke="#f0c14b"/>
+    <text x="518" y="142" text-anchor="middle">Cosmos</text>
+    <rect x="624" y="108" width="180" height="56" rx="12" fill="#1c1830" stroke="#ff7eb3"/>
+    <text x="714" y="142" text-anchor="middle">Tron</text>
+    <rect x="820" y="108" width="264" height="56" rx="12" fill="#1c1830" stroke="#3d355f"/>
+    <text x="952" y="142" text-anchor="middle">Later chains</text>
+  </g>
+
+  <text x="36" y="190" fill="#8a829e" font-family="Segoe UI, sans-serif" font-size="12">Wallet modal already names MetaMask, Rabby, Trust, Coinbase, Phantom, Keplr, and TronLink.</text>
+
+  <path d="M126 164 V210" stroke="#6d648c"/>
+  <path d="M322 164 V210" stroke="#6d648c"/>
+  <path d="M518 164 V210" stroke="#6d648c"/>
+  <path d="M714 164 V210" stroke="#6d648c"/>
+  <path d="M952 164 V210" stroke="#6d648c"/>
+  <path d="M126 210 H952" stroke="#6d648c"/>
+  <path d="M560 210 V236" stroke="#6d648c"/>
+  <path d="M554 230 L560 242 L566 230" fill="none" stroke="#6d648c"/>
+
+  <rect x="280" y="246" width="560" height="64" rx="12" fill="#241c40" stroke="#f0c14b"/>
+  <text x="560" y="272" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="16" font-weight="650">Quote and route</text>
+  <text x="560" y="294" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">One price, one BET unit of account, best chain chosen per order</text>
+
+  <path d="M400 310 V344" stroke="#6d648c"/>
+  <path d="M720 310 V344" stroke="#6d648c"/>
+  <path d="M394 338 L400 350 L406 338" fill="none" stroke="#6d648c"/>
+  <path d="M714 338 L720 350 L726 338" fill="none" stroke="#6d648c"/>
+
+  <rect x="120" y="354" width="360" height="72" rx="12" fill="#1c1830" stroke="#3d355f"/>
+  <text x="300" y="384" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Chain adapters</text>
+  <text x="300" y="406" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Build, submit, and watch finality</text>
+
+  <rect x="640" y="354" width="360" height="72" rx="12" fill="#1c1830" stroke="#3d355f"/>
+  <text x="820" y="384" text-anchor="middle" fill="#f4f1ea" font-family="Segoe UI, sans-serif" font-size="15">Trading ledger</text>
+  <text x="820" y="406" text-anchor="middle" fill="#b7b0c9" font-family="Segoe UI, sans-serif" font-size="13">Fills, fees, and the history page</text>
+</svg>
